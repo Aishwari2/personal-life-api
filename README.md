@@ -2,7 +2,7 @@
 
 # 🌸 Little Life — Personal Life API & Digital Sanctuary 🌸
 
-> *"A little progress, a lot of life."*
+> *"A little progress, a lot of life!"*
 
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 [![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev)
