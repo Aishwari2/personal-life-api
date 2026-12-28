@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌸 Little Life — Personal Life API & Digital Sanctuary
+# 🌸 Little Life — Personal Life API & Digital Sanctuary 🌸
 
 > *"A little progress, a lot of life."*
 
